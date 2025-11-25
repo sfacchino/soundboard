@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width" />
+		<title>JS Bin</title>
+		<style>
+			.btn {
+				border: none;
+				background-color: crimson;
+				border-radius: 50%;
+				height: 50px;
+				width: 50px;
+				cursor: pointer;
+				transition: all ease-in-out 100ms;
+			}
+			.btn2 {
+				border: none;
+				background-color: crimson;
+				border-radius: 50%;
+				height: 50px;
+				width: 50px;
+				cursor: pointer;
+				transition: all ease-in-out 100ms;
+			}
+			.btn3 {
+				border: none;
+				background-color: crimson;
+				border-radius: 50%;
+				height: 50px;
+				width: 50px;
+				cursor: pointer;
+				transition: all ease-in-out 100ms;
+			}
+			.btn4 {
+				border: none;
+				background-color: crimson;
+				border-radius: 50%;
+				height: 50px;
+				width: 50px;
+				cursor: pointer;
+				transition: all ease-in-out 100ms;
+			}
+
+			.btn:active {
+				transform: translateY(10px) scale(0.9);
+			}
+		</style>
+	</head>
+	<body>
+		<main>
+			<!-- <button id="btn1" class="btn">cb12</button>
+    <button id="btn3" class="btn">flash</button>
+    <button id="btn3" class="btn">gotaga</button>
+    <button id="btn4" class="btn">garmin</button> -->
+		</main>
+		<script>
+			const $main = document.querySelector("main");
+			const $btnl = document.createElement("button");
+
+			$btnl.classList.add("btn");
+
+			$main.appendChild($btnl);
+
+			const $btn1 = document.querySelector(".btn");
+			const cb12 = new Audio("assets/la-cb12-svp-anyme.mp3");
+
+			const $btn2 = document.querySelector(".btn2");
+			const csgoflash = new Audio("assets/cs-go-flashbang.mp3");
+
+			const $btn3 = document.querySelector(".btn3");
+			const ohohohgotaga = new Audio(
+				"assets/oh-oh-oh-gotaga-lien-description.mp3"
+			);
+
+			const $btn4 = document.querySelector(".btn4");
+			const okaygarmin = new Audio("assets/okay-garmin.mp3");
+
+			window.addEventListener("keydown", (e) => {
+				console.log(e.key);
+				if (e.key == "e") {
+					csgoflash.play();
+				}
+			});
+
+			$btn1.addEventListener("click", () => {
+				cb12.play();
+			});
+
+			$btn2.addEventListener("click", () => {
+				csgoflash.play();
+			});
+
+			$btn3.addEventListener("click", () => {
+				ohohohgotaga.play();
+			});
+
+			$btn4.addEventListener("click", () => {
+				okaygarmin.play();
+			});
+		</script>
+	</body>
+</html>
